@@ -1,0 +1,51 @@
+product_id,product_name,category,sub_category,price_usd,rating_stars,review_count
+1,Hydrating Facial Moisturizer,Beauty & Personal Care,Skincare,20,4.7,120
+2,Anti-Dandruff Shampoo,Beauty & Personal Care,Hair Care,15,4.5,85
+3,Matte Liquid Foundation,Beauty & Personal Care,Makeup,22,4.6,98
+4,Eau de Parfum - Floral Scent,Beauty & Personal Care,Fragrances,35,4.8,160
+5,Men's Shaving Kit,Beauty & Personal Care,Grooming,18,4.4,70
+6,Nourishing Body Wash,Beauty & Personal Care,Bath & Body,13,4.7,140
+7,Glossy Nail Polish,Beauty & Personal Care,Nail Care,8,4.5,65
+8,Moisturizing Conditioner,Beauty & Personal Care,Hair Care,17,4.6,110
+9,Triple Blade Razor,Beauty & Personal Care,Men's Grooming Products,10,4.3,55
+10,Vitamin C Supplement,Beauty & Personal Care,Health & Wellness Products,30,4.7,200
+11,Wireless Bluetooth Headphones,Electronics & Gadgets,Audio,79.99,4.7,230
+12,Smartphone - 128GB,Electronics & Gadgets,Mobile Phones,450,4.6,320
+13,55-Inch 4K Ultra HD TV,Electronics & Gadgets,Televisions,900,4.8,190
+14,"Gaming Laptop - 16GB RAM, 512GB SSD",Electronics & Gadgets,Computers,1200,4.9,210
+15,Smartwatch - Fitness Tracker,Electronics & Gadgets,Wearables,150,4.5,130
+16,10.1-Inch Android Tablet,Electronics & Gadgets,Tablets,200,4.3,95
+17,Portable Bluetooth Speaker,Electronics & Gadgets,Audio,50,4.7,180
+18,DSLR Camera - 24MP,Electronics & Gadgets,Cameras,850,4.8,115
+19,USB Drive - 64GB,Electronics & Gadgets,Storage,12,4.2,75
+20,4K Action Camera,Electronics & Gadgets,Cameras,180,4.6,90
+21,Men's Denim Jacket,Fashion & Apparel,Men's Clothing,35,4.5,150
+22,Women's Floral Maxi Dress,Fashion & Apparel,Women's Clothing,42,4.8,95
+23,Unisex Casual Sneakers,Fashion & Apparel,Footwear,55,4.7,210
+24,Leather Tote Bag,Fashion & Apparel,Accessories,60,4.6,130
+25,Polarized Sunglasses,Fashion & Apparel,Accessories,25,4.4,90
+26,Men's Formal Shirt,Fashion & Apparel,Men's Clothing,31,4.3,85
+27,Women's High Heels,Fashion & Apparel,Footwear,45,4.6,105
+28,Graphic Print T-Shirt,Fashion & Apparel,Men's Clothing,18,4.5,200
+29,Women's Designer Handbag,Fashion & Apparel,Accessories,75,4.9,150
+30,Comfortable Flip-Flops,Fashion & Apparel,Footwear,12,4.2,70
+31,Modern Leather Sofa,Home & Kitchen,Furniture,1200,4.8,220
+32,Stainless Steel Refrigerator,Home & Kitchen,Kitchen Appliances,950,4.6,150
+33,Cordless Vacuum Cleaner,Home & Kitchen,Home Appliances,180,4.4,180
+34,Non-Stick Cookware Set,Home & Kitchen,Cookware & Bakeware,250,4.7,95
+35,Porcelain Dinnerware Set,Home & Kitchen,Dinnerware & Serveware,160,4.9,70
+36,Memory Foam Mattress,Home & Kitchen,Bedding,750,4.8,140
+37,Contemporary Table Lamp,Home & Kitchen,Lighting,50,4.5,85
+38,Hand-Woven Area Rug,Home & Kitchen,Home Decor,200,4.6,110
+39,Plastic Storage Boxes - Set of 4,Home & Kitchen,Storage & Organization,80,4.3,55
+40,Eco-Friendly Cleaning Supplies Kit,Home & Kitchen,Cleaning Supplies,100,4.8,120
+41,Foldable Electric Treadmill,Health & Fitness,Fitness Equipment,3500,4.7,320
+42,Adjustable Dumbbell Set - 20kg,Health & Fitness,Fitness Equipment,600,4.5,260
+43,Whey Protein Powder - 2kg,Health & Fitness,Sports Nutrition,350,4.6,180
+44,Digital Blood Pressure Monitor,Health & Fitness,Health Monitors,220,4.8,210
+45,Compact First Aid Kit,Health & Fitness,First Aid,120,4.9,150
+46,Alcohol-Based Hand Sanitizer - 500ml,Health & Fitness,Personal Health,8,4.5,90
+47,Workout Gloves - Pair,Health & Fitness,Sports Gear & Accessories,30,4.4,100
+48,Infrared Digital Thermometer,Health & Fitness,Health Monitors,150,4.7,120
+49,Non-Slip Yoga Mat,Health & Fitness,Yoga & Meditation Supplies,50,4.6,200
+50,Adjustable Knee Pads,Health & Fitness,Sports Gear & Accessories,40,4.3,70
